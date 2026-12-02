@@ -7,7 +7,7 @@ The brand covers:
 
 - The University of Bristol name, crest and logo.
 - The Bristol Flight Lab name, bird-and-aircraft mark and wordmark.
-- The colour palette, including Bristol red `#B01C2E` and the accent colours.
+- The colour palette, including University Red `#A6192E` (Pantone 187) and the accent colours.
 - The visual design of the page layouts, including the red band, the rule, the
   slanted edge, and the placement of the marks.
 
