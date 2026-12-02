@@ -16,8 +16,8 @@
 
 :root {
   /* Brand palette, matching src/flightlab.css in the slide template. */
-  --fl-red: #b01c2e;
-  --fl-red-light: #e2394d;
+  --fl-red: #a6192e;
+  --fl-red-light: #e12843;
   --fl-grey: #e3e6e5;
   --fl-teal: #00c0b5;
   --fl-cyan: #0cc6de;
@@ -39,16 +39,16 @@
 
 :root,
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color:          #b01c2e;
-  --md-primary-fg-color--light:   #c94759;
-  --md-primary-fg-color--dark:    #8c1624;
+  --md-primary-fg-color:          #a6192e;
+  --md-primary-fg-color--light:   #c6394e;
+  --md-primary-fg-color--dark:    #841424;
   --md-primary-bg-color:          #ffffff;
   --md-primary-bg-color--light:   #ffffffb3;
 
-  --md-accent-fg-color:           #b01c2e;
-  --md-accent-fg-color--transparent: #b01c2e1a;
+  --md-accent-fg-color:           #a6192e;
+  --md-accent-fg-color--transparent: #a6192e1a;
 
-  --md-typeset-a-color:           #b01c2e;
+  --md-typeset-a-color:           #a6192e;
   --md-code-bg-color:             #eef0ef;
   --md-code-hl-comment-color:     #00aa00;
 }
@@ -56,9 +56,9 @@
 [data-md-color-scheme="slate"] {
   --md-hue: 240;
 
-  --md-primary-fg-color:          #b01c2e;
-  --md-primary-fg-color--light:   #c94759;
-  --md-primary-fg-color--dark:    #8c1624;
+  --md-primary-fg-color:          #a6192e;
+  --md-primary-fg-color--light:   #c6394e;
+  --md-primary-fg-color--dark:    #841424;
   --md-primary-bg-color:          #ffffff;
   --md-primary-bg-color--light:   #ffffffb3;
 
